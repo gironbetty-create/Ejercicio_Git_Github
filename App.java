@@ -5,5 +5,6 @@ public class App {
 
         System.out.println("Proyecto Mi Primera Prueba Git y GitHub");
         System.out.println("¡Bienvenido al sistema bancario seguro!");
+        System.out.println("Sesión finalizada. ¡Hasta pronto!");
     }
 }
